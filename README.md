@@ -27,5 +27,3 @@ RTL design · FPGA development · finite-state machines · static timing analysi
 
 - [LinkedIn](https://www.linkedin.com/in/chinedusemmanuel)
 - [RV32I core](https://github.com/chvnedu/rv32i-single-cycle-core)
-
-IEEE Ambassador · NSBE Active Member
