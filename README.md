@@ -13,7 +13,7 @@ FPGA / RTL / RISC-V / design verification / embedded firmware. Seeking a paid Su
 
 ## Other projects
 
-- Built a 2-bit flash ADC with three LM741 comparators, a discrete binary encoder, and a resistor ladder with nominal thresholds of 1.25, 2.50, and 3.75 V. Verified comparator switching in LTspice and confirmed on the bench that two LEDs displayed all four expected codes (00, 01, 10, 11) across the 0–5 V input range.
+- Built a 2-bit flash ADC with three LM741 comparators, a discrete binary encoder, and a resistor ladder with nominal thresholds of 1.25, 2.50, and 3.75 V. Verified comparator switching in LTspice and confirmed on the bench that two LEDs displayed all four expected codes (00, 01, 10, 11) across the 0–4 V input range.
 - Developed Embedded C firmware for a MicroBlaze-based autonomous robot on Basys3, using memory-mapped GPIO and hardware timers to interface with motors, wheel encoders, and an ultrasonic sensor.
 - Designed a four-digit countdown game in structural Verilog for the Basys3 Artix-7 FPGA, using LFSRs for challenge generation and a finite-state machine to compare switch inputs.
 
