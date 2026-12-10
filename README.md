@@ -13,9 +13,9 @@ FPGA / RTL / RISC-V / design verification / embedded firmware. Seeking a paid Su
 
 ## Other projects
 
-- **[2-bit-flash-adc](https://github.com/chvnedu/2-bit-flash-adc)** — designed and simulated a 2-bit flash ADC in LTspice (three LM741 comparators, resistor ladder, discrete diode encoder); debugged the breadboard build with teammates, fixing an encoder output level too low to light the LED, and verified all four LED codes across a 0–4 V bench ramp.
-- Developed Embedded C firmware for a MicroBlaze-based autonomous robot on Basys3, using memory-mapped GPIO and hardware timers to interface with motors, wheel encoders, and an ultrasonic sensor.
-- Designed a four-digit countdown game in structural Verilog for the Basys3 Artix-7 FPGA, using LFSRs for challenge generation and a finite-state machine to compare switch inputs.
+- **[2-bit-flash-adc](https://github.com/chvnedu/2-bit-flash-adc)** — Designed and simulated a 2-bit flash ADC in LTspice using three LM741 comparators, a resistor ladder with nominal thresholds of 1.25, 2.50, and 3.75 V, and a discrete diode encoder. Debugged the breadboard build, raising the encoder middle-code output from ~2.2 V to ~3.9 V in simulation, and verified all four LED codes across a 0–4 V bench ramp.
+- **[microblaze-autonomous-robot](https://github.com/chvnedu/microblaze-autonomous-robot)** — Built Embedded C firmware for a Basys3 MicroBlaze robot that navigates to user-entered XY coordinates (±30) through a MOVE_Y, TURN, and MOVE_X state machine, with software PWM, proportional encoder correction, and HC-SR04 obstacle avoidance.
+- Designed a four-digit countdown game in structural Verilog for the Basys3 Artix-7 FPGA, using LFSR challenge generation, binary switch input checking, debounced buttons, and a multiplexed seven-segment display against a 16-LED countdown timer.
 
 ## Skills
 
@@ -28,3 +28,6 @@ RTL design · FPGA development · finite-state machines · static timing analysi
 - [LinkedIn](https://www.linkedin.com/in/chinedusemmanuel)
 - [RV32I core](https://github.com/chvnedu/rv32i-single-cycle-core)
 - [2-bit flash ADC](https://github.com/chvnedu/2-bit-flash-adc)
+- [MicroBlaze autonomous robot](https://github.com/chvnedu/microblaze-autonomous-robot)
+
+IEEE Ambassador · NSBE Active Member
