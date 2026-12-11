@@ -15,7 +15,7 @@ FPGA / RTL / RISC-V / design verification / embedded firmware. Seeking a paid Su
 
 - **[2-bit-flash-adc](https://github.com/chvnedu/2-bit-flash-adc)** — Designed and simulated a 2-bit flash ADC in LTspice using three LM741 comparators, a resistor ladder with nominal thresholds of 1.25, 2.50, and 3.75 V, and a discrete diode encoder. Debugged the breadboard build, raising the encoder middle-code output from ~2.2 V to ~3.9 V in simulation, and verified all four LED codes across a 0–4 V bench ramp.
 - **[microblaze-autonomous-robot](https://github.com/chvnedu/microblaze-autonomous-robot)** — Built Embedded C firmware for a Basys3 MicroBlaze robot that navigates to user-entered XY coordinates (±30) through a MOVE_Y, TURN, and MOVE_X state machine, with software PWM, proportional encoder correction, and HC-SR04 obstacle avoidance.
-- Designed a four-digit countdown game in structural Verilog for the Basys3 Artix-7 FPGA, using LFSR challenge generation, binary switch input checking, debounced buttons, and a multiplexed seven-segment display against a 16-LED countdown timer.
+- **[bomb-diffuser-fpga](https://github.com/chvnedu/bomb-diffuser-fpga)** — Designed a four-digit countdown game in structural Verilog for the Basys3 Artix-7 FPGA, using LFSR challenge generation, binary switch input checking, debounced buttons, and a multiplexed seven-segment display against a 16-LED countdown timer.
 
 ## Skills
 
