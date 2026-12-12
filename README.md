@@ -29,5 +29,6 @@ RTL design · FPGA development · finite-state machines · static timing analysi
 - [RV32I core](https://github.com/chvnedu/rv32i-single-cycle-core)
 - [2-bit flash ADC](https://github.com/chvnedu/2-bit-flash-adc)
 - [MicroBlaze autonomous robot](https://github.com/chvnedu/microblaze-autonomous-robot)
+- [Bomb Diffuser](https://github.com/chvnedu/bomb-diffuser-fpga)
 
 IEEE Ambassador · NSBE Active Member
