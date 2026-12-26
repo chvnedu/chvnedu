@@ -6,10 +6,10 @@ FPGA / RTL / RISC-V / design verification / embedded firmware. Seeking a paid Su
 
 ## Flagship project
 
-**[rv32i-single-cycle-core](https://github.com/chvnedu/rv32i-single-cycle-core)** — a 32-bit single-cycle RV32I processor in Verilog, supporting ADD, SUB, ADDI, AND, OR, and XOR, with a C reference model for the same subset.
+**[rv32i-single-cycle-core](https://github.com/chvnedu/rv32i-single-cycle-core)** — a 32-bit single-cycle RV32I processor in Verilog, supporting a 21-instruction subset including U-type LUI/AUIPC, with a C reference model.
 
-- Passed all 7 self-checking Verilator test suites, including a 13-word CPU integration test covering register writeback, immediate edge cases, x0 protection, and reset.
-- Synthesized, placed, and routed the Artix-7 core in Vivado 2025.1, meeting post-route internal CPU timing at 83.33 MHz with +0.280 ns worst setup slack.
+- Passed all 7 self-checking Verilator test suites, including a CPU integration program covering register writeback, immediate edge cases, x0 protection, and reset.
+- Mutation testing caught an injected fault, and GitHub Actions CI runs the regression on every push.
 
 ## Other projects
 
